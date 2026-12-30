@@ -325,10 +325,10 @@ Commands are queued per-session. Each implant receives one command per check-in.
           |                     |                      |
           v                     v                      v
    +-----------+         +-------------+         +-----------+
-   | Staging  |         | C2 Beacon  |         | Reverse   |
-   | :8080    |         | :8080/c2/* |         | Shell     |
-   | /template|         | endpoints  |         | :4444     |
-   +-----+----+         +------+------+         +-----+-----+
+   | Staging  |          |  C2 Beacon  |         | Reverse   |
+   | :8080    |          |  :8080/c2/* |         | Shell     |
+   | /template|          |  endpoints  |         | :4444     |
+   +-----+----+          +------+------+         +-----+-----+
          |                      |                      |
          v                      v                      v
     Documents               Implants              TCP Shells
