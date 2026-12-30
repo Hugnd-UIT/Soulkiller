@@ -381,10 +381,6 @@ def headless_generate(config: dict):
     print(f"{C.GREEN}[+] Generated: {fname}{C.RESET}")
 
 
-# ------------------------------------------------------------------ #
-#  Subcommands                                                         #
-# ------------------------------------------------------------------ #
-
 def cmd_generate(args):
     config = load_config(args.config) if args.config else {}
     if args.headless:
