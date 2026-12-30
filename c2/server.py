@@ -58,7 +58,7 @@ _active_shells: dict[str, dict] = {}
 C2_BANNER = f"""
 {C.H}{C.BD}
    ╔══════════════════════════════════════════════════════╗
-   ║            NIGHTSHADE C4  C2  SERVER                 ║
+   ║                 SOULKILLER SERVER                    ║
    ║            APT-Grade Command & Control               ║
    ╚══════════════════════════════════════════════════════╝
 {C.RS}

@@ -206,10 +206,10 @@ class VBAObfuscator:
             # Insert dead code after certain lines
             if "Function" in line or "Sub" in line:
                 # Rename function/sub
-                if "Nightshade" in line:
+                if "Soulkiller" in line:
                     func_count += 1
                     new_name = VBAObfuscator.random_var()
-                    line = line.replace("NightshadeInitialize", new_name)
+                    line = line.replace("SoulkillerInitialize", new_name)
 
             # Short junk comment on some lines
             if random.random() < 0.15 and len(line) > 10:

