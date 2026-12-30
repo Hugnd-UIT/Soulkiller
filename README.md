@@ -342,6 +342,3 @@ Commands are queued per-session. Each implant receives one command per check-in.
 ```
 
 ---
-
-
-<img width="866" height="150" alt="image4" src="https://github.com/user-attachments/assets/cb946934-dd9f-4c3c-ba3f-2f9198ddf60e" />
